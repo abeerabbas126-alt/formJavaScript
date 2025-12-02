@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><form></form></title>
+    <style>
+       *{
+font-family: Arial, Helvetica, sans-serif;
+       } 
+        body{
+            margin: 0;
+        }
+        .container{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            gap: 40px;
+            background-image: url(./55db86450d717e617bbf11046e139e17.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .title{
+            font-size: 40px;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 1px 1px 30px black;
+        }
+        input{
+            font-size: 20px;
+            padding: 5px;
+            margin-bottom: 10px;
+        }
+        label{
+            font-size: 20px;
+        }
+        input[type=submit]{
+            background-color: rgb(230, 161, 207);
+            border: 0.1px solid black;
+        }
+    input[type=submit]:hover{
+background-color: blue;
+cursor: pointer;
+transition-duration: .5s;
+    }
+    </style>
+</head>
+<body>
+ <div class="container">
+    <div class="title">
+     Contact Us
+    </div>
+    <form action="" onsubmit="return abeer()">
+        <label for="username"> username</label>
+        <input type="text"placeholder="username"id="username">
+        <div id="name_error"></div>
+        <label for="phone"> phone</label>
+        <input type="phone"placeholder="phone"id="phone">
+        <div id="phone_error"></div>
+        <label for="email"> Email</label>
+        <input type="email"placeholder="email"id="email">
+        <div id="email_error"></div>
+        <label for="password">password</label>
+        <input type="password"placeholder="password"id="password">
+        <div id="password_error"></div>
+        <input type="submit">
+    </form> 
+</div>   
+
+
+<script src="./javas.js">
+
+</script>
+</body>
+</html>
